@@ -1,7 +1,0 @@
-[Desktop Entry]
-Type=Application
-Name=Rift S SteamVR
-Exec=/opt/rift-s-linux/bin/rifts-steamvr
-Icon=steam
-Terminal=false
-Categories=Game;
