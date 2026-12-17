@@ -1,0 +1,101 @@
+{
+  "controller_type": "monado_ext_hand_interaction_ext",
+  "device_class": "TrackedDeviceClass_Controller",
+  "driver_name": "monado",
+  "input_bindingui_left": {
+    "image": "{indexcontroller}/icons/indexcontroller_left.svg"
+  },
+  "input_bindingui_mode": "controller_handed",
+  "input_bindingui_right": {
+    "image": "{indexcontroller}/icons/indexcontroller_right.svg"
+  },
+  "input_source": {
+    "/input/aim_activate_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": false,
+      "force": false,
+      "order": 0,
+      "touch": false,
+      "type": "trigger",
+      "value": true
+    },
+    "/input/grasp_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": false,
+      "force": false,
+      "order": 4,
+      "touch": false,
+      "type": "trigger",
+      "value": true
+    },
+    "/input/pinch_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": false,
+      "force": false,
+      "order": 8,
+      "touch": false,
+      "type": "trigger",
+      "value": true
+    },
+    "/pose/aim": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 12,
+      "type": "pose"
+    },
+    "/pose/grip": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 14,
+      "type": "pose"
+    },
+    "/pose/grip_surface": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 16,
+      "type": "pose"
+    },
+    "/pose/palm_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 18,
+      "type": "pose"
+    },
+    "/pose/pinch_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 20,
+      "type": "pose"
+    },
+    "/pose/poke_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 22,
+      "type": "pose"
+    }
+  },
+  "json_id": "input_profile",
+  "resource_root": "steamvr-monado",
+  "should_show_binding_errors": true
+}

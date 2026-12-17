@@ -1,0 +1,123 @@
+{
+  "controller_type": "vive_controller",
+  "device_class": "TrackedDeviceClass_Controller",
+  "driver_name": "monado",
+  "input_bindingui_left": {
+    "image": "{indexcontroller}/icons/indexcontroller_left.svg"
+  },
+  "input_bindingui_mode": "controller_handed",
+  "input_bindingui_right": {
+    "image": "{indexcontroller}/icons/indexcontroller_right.svg"
+  },
+  "input_source": {
+    "/input/application_menu": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 0,
+      "touch": false,
+      "type": "button"
+    },
+    "/input/grip": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 2,
+      "touch": false,
+      "type": "button"
+    },
+    "/input/system": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 4,
+      "touch": false,
+      "type": "button"
+    },
+    "/input/trackpad": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 6,
+      "type": "trackpad"
+    },
+    "/input/trigger": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "force": false,
+      "order": 12,
+      "touch": false,
+      "type": "trigger",
+      "value": true
+    },
+    "/output/haptic": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 16,
+      "type": "vibration"
+    },
+    "/pose/aim": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 18,
+      "type": "pose"
+    },
+    "/pose/grip": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 20,
+      "type": "pose"
+    },
+    "/pose/grip_surface": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 22,
+      "type": "pose"
+    },
+    "/pose/palm_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 24,
+      "type": "pose"
+    },
+    "/pose/pinch_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 26,
+      "type": "pose"
+    },
+    "/pose/poke_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 28,
+      "type": "pose"
+    }
+  },
+  "json_id": "input_profile",
+  "resource_root": "steamvr-monado",
+  "should_show_binding_errors": true
+}

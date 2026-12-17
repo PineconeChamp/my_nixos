@@ -1,0 +1,83 @@
+{
+  "controller_type": "monado_google_daydream_controller",
+  "device_class": "TrackedDeviceClass_Controller",
+  "driver_name": "monado",
+  "input_bindingui_left": {
+    "image": "{indexcontroller}/icons/indexcontroller_left.svg"
+  },
+  "input_bindingui_mode": "controller_handed",
+  "input_bindingui_right": {
+    "image": "{indexcontroller}/icons/indexcontroller_right.svg"
+  },
+  "input_source": {
+    "/input/select": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 0,
+      "touch": false,
+      "type": "button"
+    },
+    "/input/trackpad": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 2,
+      "type": "trackpad"
+    },
+    "/pose/aim": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 8,
+      "type": "pose"
+    },
+    "/pose/grip": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 10,
+      "type": "pose"
+    },
+    "/pose/grip_surface": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 12,
+      "type": "pose"
+    },
+    "/pose/palm_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 14,
+      "type": "pose"
+    },
+    "/pose/pinch_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 16,
+      "type": "pose"
+    },
+    "/pose/poke_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 18,
+      "type": "pose"
+    }
+  },
+  "json_id": "input_profile",
+  "resource_root": "steamvr-monado",
+  "should_show_binding_errors": true
+}

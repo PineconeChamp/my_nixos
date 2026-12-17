@@ -10,6 +10,11 @@
         "networkmanager"
         "wheel"
         "audio"
+        "adbusers"
+        "video"
+        "uinput"
+        "dialout"
+        "uucp"
       ];
       packages = with pkgs; [];
     };

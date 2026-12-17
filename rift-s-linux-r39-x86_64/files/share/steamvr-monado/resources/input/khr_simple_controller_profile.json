@@ -1,0 +1,93 @@
+{
+  "controller_type": "khr_simple_controller",
+  "device_class": "TrackedDeviceClass_Controller",
+  "driver_name": "monado",
+  "input_bindingui_left": {
+    "image": "{indexcontroller}/icons/indexcontroller_left.svg"
+  },
+  "input_bindingui_mode": "controller_handed",
+  "input_bindingui_right": {
+    "image": "{indexcontroller}/icons/indexcontroller_right.svg"
+  },
+  "input_source": {
+    "/input/menu": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 0,
+      "touch": false,
+      "type": "button"
+    },
+    "/input/select": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 2,
+      "touch": false,
+      "type": "button"
+    },
+    "/output/haptic": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 4,
+      "type": "vibration"
+    },
+    "/pose/aim": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 6,
+      "type": "pose"
+    },
+    "/pose/grip": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 8,
+      "type": "pose"
+    },
+    "/pose/grip_surface": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 10,
+      "type": "pose"
+    },
+    "/pose/palm_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 12,
+      "type": "pose"
+    },
+    "/pose/pinch_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 14,
+      "type": "pose"
+    },
+    "/pose/poke_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 16,
+      "type": "pose"
+    }
+  },
+  "json_id": "input_profile",
+  "resource_root": "steamvr-monado",
+  "should_show_binding_errors": true
+}

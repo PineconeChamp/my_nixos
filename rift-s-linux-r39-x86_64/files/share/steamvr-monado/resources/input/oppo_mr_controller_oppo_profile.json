@@ -1,0 +1,175 @@
+{
+  "controller_type": "monado_oppo_mr_controller_oppo",
+  "device_class": "TrackedDeviceClass_Controller",
+  "driver_name": "monado",
+  "input_bindingui_left": {
+    "image": "{indexcontroller}/icons/indexcontroller_left.svg"
+  },
+  "input_bindingui_mode": "controller_handed",
+  "input_bindingui_right": {
+    "image": "{indexcontroller}/icons/indexcontroller_right.svg"
+  },
+  "input_source": {
+    "/input/a": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 0,
+      "touch": true,
+      "type": "button"
+    },
+    "/input/b": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 2,
+      "touch": true,
+      "type": "button"
+    },
+    "/input/grip": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": false,
+      "force": false,
+      "order": 4,
+      "touch": false,
+      "type": "trigger",
+      "value": true
+    },
+    "/input/heartrate_oppo": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 6,
+      "type": "heartrate"
+    },
+    "/input/home": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 7,
+      "touch": false,
+      "type": "button"
+    },
+    "/input/joystick": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 8,
+      "touch": true,
+      "type": "joystick"
+    },
+    "/input/menu": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 14,
+      "touch": false,
+      "type": "button"
+    },
+    "/input/trigger": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": false,
+      "force": false,
+      "order": 15,
+      "touch": true,
+      "type": "trigger",
+      "value": true
+    },
+    "/input/x": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 19,
+      "touch": true,
+      "type": "button"
+    },
+    "/input/y": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "click": true,
+      "order": 21,
+      "touch": true,
+      "type": "button"
+    },
+    "/output/haptic": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 23,
+      "type": "vibration"
+    },
+    "/pose/aim": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 25,
+      "type": "pose"
+    },
+    "/pose/grip": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 27,
+      "type": "pose"
+    },
+    "/pose/grip_surface": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 29,
+      "type": "pose"
+    },
+    "/pose/palm_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 31,
+      "type": "pose"
+    },
+    "/pose/pinch_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 33,
+      "type": "pose"
+    },
+    "/pose/poke_ext": {
+      "binding_image_point": [
+        0,
+        0
+      ],
+      "order": 35,
+      "type": "pose"
+    }
+  },
+  "json_id": "input_profile",
+  "resource_root": "steamvr-monado",
+  "should_show_binding_errors": true
+}

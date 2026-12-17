@@ -1,0 +1,6 @@
+{
+   "driver_monado" : {
+      "enable" : true,
+      "enableNativeRoomSetup" : true
+   }
+}

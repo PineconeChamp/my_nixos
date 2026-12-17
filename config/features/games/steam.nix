@@ -6,6 +6,7 @@
 
     environment.systemPackages = with pkgs; [
       mangohud
+      steam-run
     ];
     
     programs.gamemode.enable = true;

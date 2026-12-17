@@ -10,6 +10,17 @@
     
     # Nixify flatpak installs
     nix-flatpak.url = "github:gmodena/nix-flatpak/?ref=latest";
+    
+    # snappkgs
+    nix-snapd = {
+      url = "github:nix-community/nix-snapd";
+    };
+
+    # Hytale
+    hytale-launcher = {
+      url = "github:JPyke3/hytale-launcher-nix";
+    };
+
   };
 
   outputs = inputs: 

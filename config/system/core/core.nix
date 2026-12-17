@@ -28,7 +28,6 @@
       lsof
       gvfs
       libnotify
-      python315
       curlWithGnuTls
       wget
     ];

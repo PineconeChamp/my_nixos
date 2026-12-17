@@ -18,6 +18,10 @@
       lxqt.lxqt-policykit
       putty
       filezilla
+      keepassxc
+      jdk25
+      fotema
+      ffmpeg
     ];
   };
 }
